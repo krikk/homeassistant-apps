@@ -1,4 +1,4 @@
-FROM ghcr.io/termix-ssh/termix:26.12.0
+FROM ghcr.io/termix-ssh/termix:26.12.1
 
 USER root
 

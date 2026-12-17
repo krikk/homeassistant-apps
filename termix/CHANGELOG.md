@@ -1,5 +1,9 @@
 # Changelog
 
+## 26.12.1
+
+- Updated upstream termix to 26.12.1.
+
 ## 26.12.0
 
 - Updated upstream termix to 26.12.0.
